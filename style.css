@@ -6,7 +6,7 @@
 }
 
 body {
-    background-color: #000000;
+    background-color: #ff0000;
 }
 
 .logo-image {
@@ -27,7 +27,7 @@ p {
     width: 299px;
     height: 20px;
     margin-top: 30px;
-    margin-left: 44%;
+    margin-left: 45%;
     font-size: 30px;
     font-weight: 400;
     color: #ffffff;
@@ -36,13 +36,14 @@ p {
 
 .container {
     margin-top: 20px;
+    margin-left: 130px;
 }
 
 .input {
     font-weight: 500;
     font-size: 40px;
     line-height: 100%;
-    color: #FFFFFF40;
+    color: #000000;
     width: 342px;
     height: 74px;
     margin-top: 20px;
@@ -57,7 +58,7 @@ p {
     font-weight: 500;
     font-size: 40px;
     line-height: 100%;
-    color: #FFFFFF40;
+    color: #000000;
     width: 342px;
     height: 74px;
     margin-top: 20px;
@@ -77,8 +78,18 @@ button {
     width: 342px;
     height: 72px;
     margin-top: 70px;
-    margin-left: 849px;
+    margin-left: 990px;
     border-radius: 10px;
     opacity: 1;
-    background: #AEC346;
+    background: #00ff00;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    opacity: 0.6;
 }

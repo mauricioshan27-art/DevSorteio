@@ -6,24 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
     <title>Sorteio</title>
 </head>
 
 <body>
     <img class="logo-image" src="./assest/dado sorteio.png" alt="logo-image">
-    
+
     <h1>DevSorteio</h1>
 
     <p>Sortear um número</p>
+
     <div class="container">
-        <input placeholder="entre" class="input">
-        <input placeholder="e" class="input-1">
+        <input placeholder="entre" class="input" type="number">
+        <input placeholder="e" class="input-1" type="number">
     </div>
 
-    <button>Sortear</button>
+    <button onclick="generateNumber()">Sortear</button>
 
 </body>
-
+<script src="./script.js"></script>
 </html>
